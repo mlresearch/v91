@@ -29,6 +29,7 @@ lastpage: 36
 page: 15-36
 order: 15
 cycles: false
+bibtex_author: Nouretdinov, Ilia and Volkhonskiy, Denis and Lim, Pitt and Toccaceli, Paolo and Gammerman, Alexander
 author:
 - given: Ilia
   family: Nouretdinov
